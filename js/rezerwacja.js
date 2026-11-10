@@ -28,7 +28,7 @@
     var HOURS = {
         0: null,      // niedziela
         1: [7, 19],   // poniedziałek
-        2: [7, 19],   // wtorek
+        2: [7, 20],   // wtorek
         3: [7, 19],   // środa
         4: [7, 20],   // czwartek
         5: [7, 20],   // piątek
