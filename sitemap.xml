@@ -80,9 +80,15 @@
   </url>
   <url>
     <loc>https://www.sscar.pl/blog.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sscar.pl/blog/geometria-po-liftingu-nissan-patrol.html</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.sscar.pl/blog/dodge-challenger-silnik-hemi.html</loc>
