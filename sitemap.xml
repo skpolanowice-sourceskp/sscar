@@ -80,9 +80,15 @@
   </url>
   <url>
     <loc>https://www.sscar.pl/blog.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sscar.pl/blog/auto-przed-swiateczna-trasa.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.sscar.pl/blog/bmw-m5-competition-geometria.html</loc>
